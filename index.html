@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imaoruen Saviour | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner">
+                <div class="spinner-circle"></div>
+                <div class="spinner-circle"></div>
+                <div class="spinner-circle"></div>
+            </div>
+            <h2>Loading Portfolio</h2>
+            <p>Preparing amazing content for you...</p>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h2>Imaoruen Saviour</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#ai" class="nav-link">AI &amp; Tech</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item">
+                    <div class="search-container">
+                        <input type="text" id="search-input" placeholder="Search...">
+                        <button id="search-btn"><i class="fas fa-search"></i></button>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <button id="theme-toggle" class="theme-toggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Imaoruen Ikata Saviour</h1>
+            <p class="hero-subtitle">Software Developer | Graphic Designer | Spreadsheet Automation Expert</p>
+            <p class="hero-description">Creating digital solutions that blend functionality with aesthetics</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- Creative 3D Text Animation replacing profile picture -->
+            <div class="creative-code-container">
+                <div class="code-typing">
+                    <div class="code-line">&lt;<span class="tag">div</span> <span class="attr">class</span>=<span class="string">"creative"</span>&gt;</div>
+                    <div class="code-line indent">✨ <span class="keyword">let</span> <span class="variable">ideas</span> = <span class="string">"∞"</span>;</div>
+                    <div class="code-line indent">⚡ <span class="keyword">function</span> <span class="function">createMagic</span>() {</div>
+                    <div class="code-line indent-double">🚀 <span class="keyword">return</span> <span class="string">"Code. Design. Automate."</span>;</div>
+                    <div class="code-line indent">}</div>
+                    <div class="code-line">&lt;/<span class="tag">div</span>&gt;</div>
+                </div>
+                <div class="creative-glow"></div>
+                <div class="floating-icons">
+                    <i class="fas fa-code"></i>
+                    <i class="fas fa-palette"></i>
+                    <i class="fas fa-table"></i>
+                    <i class="fas fa-robot"></i>
+                    <i class="fas fa-bolt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a versatile professional with expertise in software development, graphic design, and spreadsheet automation. With a passion for creating efficient and visually appealing solutions, I help businesses streamline their processes and enhance their digital presence.</p>
+                    <p>My approach combines technical expertise with creative thinking to deliver solutions that not only work well but also look great and provide exceptional user experiences.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>30+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="profile-image-container">
+                        <img src="assets/images/group.jpg" alt="Imaoruen Ikata - About" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="software">Software Development</button>
+                <button class="filter-btn" data-filter="design">Graphic Design</button>
+                <button class="filter-btn" data-filter="spreadsheet">Spreadsheet Automation</button>
+            </div>
+            <div class="skills-container">
+                <!-- Software Development Skill -->
+                <div class="skill-card" data-category="software">
+                    <div class="skill-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Software Development</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="95"></div>
+                        </div>
+                        <span class="progress-text">100%</span>
+                    </div>
+                    <div class="skill-technologies">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">TypeScript</span>
+                    </div>
+                    <p class="skill-description">Building responsive web applications and robust backend systems using modern technologies and best practices.</p>
+                    <div class="skill-actions">
+                        <button class="action-btn gallery-btn" data-skill="software">
+                            <i class="fas fa-images"></i> Gallery
+                        </button>
+                        <button class="action-btn video-btn" data-skill="software">
+                            <i class="fas fa-play-circle"></i> Videos
+                        </button>
+                        <button class="action-btn detail-btn" data-skill="software">
+                            <i class="fas fa-info-circle"></i> Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Graphic Design Skill -->
+                <div class="skill-card" data-category="design">
+                    <div class="skill-header">
+                        <i class="fas fa-palette"></i>
+                        <h3>Graphic Design</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="90"></div>
+                        </div>
+                        <span class="progress-text">90%</span>
+                    </div>
+                    <div class="skill-technologies">
+                        <span class="tech-tag">Canva</span>
+                        <span class="tech-tag">Adobe Express</span>
+                        <span class="tech-tag">LLM Integration</span>
+                    </div>
+                    <p class="skill-description">Creating visually compelling designs for digital and print media that effectively communicate brand messages.</p>
+                    <div class="skill-actions">
+                        <button class="action-btn gallery-btn" data-skill="design">
+                            <i class="fas fa-images"></i> Gallery
+                        </button>
+                        <button class="action-btn video-btn" data-skill="design">
+                            <i class="fas fa-play-circle"></i> Videos
+                        </button>
+                        <button class="action-btn detail-btn" data-skill="design">
+                            <i class="fas fa-info-circle"></i> Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Spreadsheet Automation Skill -->
+                <div class="skill-card" data-category="spreadsheet">
+                    <div class="skill-header">
+                        <i class="fas fa-table"></i>
+                        <h3>Spreadsheet Automation</h3>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="92"></div>
+                        </div>
+                        <span class="progress-text">99%</span>
+                    </div>
+                    <div class="skill-technologies">
+                        <span class="tech-tag">Microsoft Excel</span>
+                        <span class="tech-tag">VBA</span>
+                        <span class="tech-tag">Dashboard</span>
+                        <span class="tech-tag">Automation</span>
+                    </div>
+                    <p class="skill-description">Developing automated spreadsheet solutions that streamline data processing and enhance business productivity.</p>
+                    <div class="skill-actions">
+                        <button class="action-btn gallery-btn" data-skill="spreadsheet">
+                            <i class="fas fa-images"></i> Gallery
+                        </button>
+                        <button class="action-btn video-btn" data-skill="spreadsheet">
+                            <i class="fas fa-play-circle"></i> Videos
+                        </button>
+                        <button class="action-btn detail-btn" data-skill="spreadsheet">
+                            <i class="fas fa-info-circle"></i> Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- NEW: AI & Advanced Technology Section                     -->
+    <!-- ========================================================= -->
+    <section id="ai" class="ai-section">
+        <div class="ai-background">
+            <div class="ai-grid-overlay"></div>
+            <div class="ai-orb ai-orb-1"></div>
+            <div class="ai-orb ai-orb-2"></div>
+            <div class="ai-orb ai-orb-3"></div>
+        </div>
+
+        <div class="container ai-container">
+            <div class="ai-intro">
+                <span class="ai-badge">
+                    <i class="fas fa-microchip"></i> AI &amp; Advanced Technology
+                </span>
+                <h2 class="section-title ai-title">Building With AI, Not Just Around It</h2>
+                <p class="ai-lead">
+                    I integrate artificial intelligence and a modern engineering stack — <strong>React</strong>,
+                    <strong>TypeScript</strong>, <strong>Node.js</strong>, <strong>Python</strong> and cloud services —
+                    into real products. From AI-assisted software development to video generation, social media
+                    content pipelines, and a production <strong>Computer Based Test (CBT)</strong> platform used by
+                    schools across Nigeria, AI is part of how I design, build, test and ship.
+                </p>
+            </div>
+
+            <!-- Tech Stack Pills -->
+            <div class="ai-stack">
+                <span class="ai-pill"><i class="fab fa-react"></i> React</span>
+                <span class="ai-pill"><i class="fas fa-code"></i> TypeScript</span>
+                <span class="ai-pill"><i class="fab fa-node-js"></i> Node.js</span>
+                <span class="ai-pill"><i class="fab fa-python"></i> Python</span>
+                <span class="ai-pill"><i class="fas fa-database"></i> Superbase</span>
+                <span class="ai-pill"><i class="fas fa-server"></i> Express</span>
+                <span class="ai-pill"><i class="fas fa-cloud"></i> Cloud / APIs</span>
+                <span class="ai-pill"><i class="fas fa-robot"></i> LLM APIs</span>
+                <span class="ai-pill"><i class="fas fa-brain"></i> Prompt Engineering</span>
+                <span class="ai-pill"><i class="fas fa-video"></i> AI Video</span>
+                <span class="ai-pill"><i class="fas fa-share-nodes"></i> Social Automation</span>
+            </div>
+
+            <!-- AI Capability Cards -->
+            <div class="ai-capabilities">
+                <article class="ai-card">
+                    <div class="ai-card-icon"><i class="fas fa-code"></i></div>
+                    <h3>AI in Software Development</h3>
+                    <p>
+                        I use LLM assistants for architecture brainstorming, boilerplate generation, refactoring,
+                        code review and writing TypeScript types and unit tests. AI accelerates delivery while I
+                        stay responsible for correctness, security and maintainability.
+                    </p>
+                    <ul class="ai-card-list">
+                        <li>Scaffolding React + TypeScript components</li>
+                        <li>Generating and reviewing Node.js/Express APIs</li>
+                        <li>Writing Jest/Vitest tests and edge-case checks</li>
+                        <li>Debugging with AI-assisted root-cause analysis</li>
+                    </ul>
+                </article>
+
+                <article class="ai-card">
+                    <div class="ai-card-icon"><i class="fas fa-video"></i></div>
+                    <h3>AI Video Generation</h3>
+                    <p>
+                        I produce promotional and educational videos using AI-assisted scripting, voice-over,
+                        captioning and editing tools, combined with CapCut for final polish. This shortens
+                        production time from days to hours.
+                    </p>
+                    <ul class="ai-card-list">
+                        <li>AI script + storyboard generation</li>
+                        <li>Text-to-speech voice-overs</li>
+                        <li>Auto captions and translations</li>
+                        <li>Fast cuts for demos and reels</li>
+                    </ul>
+                </article>
+
+                <article class="ai-card">
+                    <div class="ai-card-icon"><i class="fas fa-share-nodes"></i></div>
+                    <h3>AI for Social Media</h3>
+                    <p>
+                        I build content pipelines that use LLMs to draft captions, hashtags and campaign ideas,
+                        then generate matching visuals and schedule posts — keeping brand voice consistent
+                        across platforms.
+                    </p>
+                    <ul class="ai-card-list">
+                        <li>Caption, hook and hashtag generation</li>
+                        <li>Campaign content calendars</li>
+                        <li>AI-assisted poster and thumbnail design</li>
+                        <li>Performance-driven iteration</li>
+                    </ul>
+                </article>
+
+                <article class="ai-card">
+                    <div class="ai-card-icon"><i class="fas fa-gears"></i></div>
+                    <h3>AI Automation &amp; Data</h3>
+                    <p>
+                        I connect AI to spreadsheets, dashboards and internal tools so repetitive work —
+                        reporting, grading, scheduling and analysis — runs automatically and accurately.
+                    </p>
+                    <ul class="ai-card-list">
+                        <li>AI-assisted data cleaning and validation</li>
+                        <li>Automated report and dashboard summaries</li>
+                        <li>Natural-language querying over school data</li>
+                        <li>Python + Excel/VBA hybrid workflows</li>
+                    </ul>
+                </article>
+            </div>
+
+            <!-- ========================================================= -->
+            <!-- NEW: Live Applications (deployed web apps)                -->
+            <!-- ========================================================= -->
+            <div class="ai-live-apps">
+                <div class="ai-live-apps-header">
+                    <span class="ai-live-tag">
+                        <i class="fas fa-globe"></i> Live Applications
+                    </span>
+                    <h3>See What I've Built — Running in Production</h3>
+                    <p>
+                        These are real, deployed web applications. Click any card to open the live app
+                        in a new tab and explore it yourself.
+                    </p>
+                </div>
+
+                <div class="ai-live-grid">
+                    <a href="https://worktrex.com.ng" target="_blank" rel="noopener noreferrer" class="ai-live-card">
+                        <div class="ai-live-card-top">
+                            <div class="ai-live-icon"><i class="fas fa-briefcase"></i></div>
+                            <span class="ai-live-status"><span class="ai-live-dot"></span> Live</span>
+                        </div>
+                        <h4>Worktrex</h4>
+                        <p class="ai-live-domain">worktrex.com.ng</p>
+                        <p class="ai-live-desc">
+                            A modern work and workforce platform built to help teams and organizations
+                            manage work, people and operations in one place.
+                        </p>
+                        <span class="ai-live-link">
+                            Visit Application <i class="fas fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </a>
+
+                    <a href="https://springreport.com.ng" target="_blank" rel="noopener noreferrer" class="ai-live-card">
+                        <div class="ai-live-card-top">
+                            <div class="ai-live-icon"><i class="fas fa-file-lines"></i></div>
+                            <span class="ai-live-status"><span class="ai-live-dot"></span> Live</span>
+                        </div>
+                        <h4>Spring Report</h4>
+                        <p class="ai-live-domain">springreport.com.ng</p>
+                        <p class="ai-live-desc">
+                            A reporting platform designed for schools and organizations to generate,
+                            manage and share accurate reports quickly and reliably.
+                        </p>
+                        <span class="ai-live-link">
+                            Visit Application <i class="fas fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </a>
+
+                    <a href="https://worktrexplatform.vercel.app" target="_blank" rel="noopener noreferrer" class="ai-live-card">
+                        <div class="ai-live-card-top">
+                            <div class="ai-live-icon"><i class="fas fa-layer-group"></i></div>
+                            <span class="ai-live-status"><span class="ai-live-dot"></span> Live</span>
+                        </div>
+                        <h4>Worktrex Platform</h4>
+                        <p class="ai-live-domain">worktrexplatform.vercel.app</p>
+                        <p class="ai-live-desc">
+                            The Worktrex web platform deployed on Vercel — a fast, modern, cloud-hosted
+                            experience showcasing the product in action.
+                        </p>
+                        <span class="ai-live-link">
+                            Visit Application <i class="fas fa-arrow-up-right-from-square"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Featured Case Study: CBT Software -->
+            <div class="ai-case-study">
+                <div class="ai-case-header">
+                    <span class="ai-case-tag"><i class="fas fa-graduation-cap"></i> Featured Case Study</span>
+                    <h3>AI-Powered Computer Based Test (CBT) Software for Nigerian Schools</h3>
+                    <p>
+                        A secure, offline-capable examination platform I designed and built for schools in Nigeria.
+                        It combines a <strong>React + TypeScript</strong> front end, a <strong>Node.js</strong>
+                        backend, and AI services for question generation, grading support, proctoring insights
+                        and result analytics.
+                    </p>
+                </div>
+
+                <div class="ai-case-grid">
+                    <div class="ai-case-block">
+                        <h4><i class="fas fa-layer-group"></i> Architecture</h4>
+                        <p>
+                            <strong>Frontend:</strong> React + TypeScript with reusable question, timer and
+                            navigation components.<br>
+                            <strong>Backend:</strong> Node.js + Express REST API with role-based auth
+                            (admin, teacher, student).<br>
+                            <strong>Data:</strong> Superbase for questions, attempts, scores and audit logs.<br>
+                            <strong>Offline mode:</strong> Local-first exam runner that syncs results when
+                            connectivity returns.
+                        </p>
+                    </div>
+
+                    <div class="ai-case-block">
+                        <h4><i class="fas fa-robot"></i> How AI Was Used</h4>
+                        <p>
+                            <strong>Question generation:</strong> Teachers paste a topic or syllabus; an LLM
+                            drafts MCQs, which are reviewed and approved before entering the bank.<br>
+                            <strong>Difficulty balancing:</strong> AI suggests question difficulty and
+                            randomises papers per student.<br>
+                            <strong>Grading support:</strong> Auto-marking for objective questions and
+                            AI-assisted rubric suggestions for theory.<br>
+                            <strong>Proctoring insights:</strong> Anomaly flags (tab switches, unusual timing)
+                            are summarised for invigilators.<br>
+                            <strong>Analytics:</strong> AI summaries highlight weak topics per class so
+                            teachers can reteach.
+                        </p>
+                    </div>
+
+                    <div class="ai-case-block">
+                        <h4><i class="fas fa-shield-halved"></i> Reliability &amp; Security</h4>
+                        <p>
+                            TypeScript strict typing reduced runtime bugs; automated tests protect grading
+                            logic; exam sessions are tokenised; answers are stored with integrity checks;
+                            and every result change is logged. The offline mode keeps exams running during
+                            power or network interruptions common in Nigerian schools.
+                        </p>
+                    </div>
+
+                    <div class="ai-case-block">
+                        <h4><i class="fas fa-chart-line"></i> Impact</h4>
+                        <p>
+                            Schools moved from days of manual marking to instant results. Teachers save
+                            hours per exam, students get faster feedback, and administrators gain clear
+                            performance dashboards. The AI layer turns raw exam data into actionable
+                            teaching insights.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Process Timeline -->
+                <div class="ai-process">
+                    <h4 class="ai-process-title">How I Built It — Step by Step</h4>
+                    <ol class="ai-timeline">
+                        <li>
+                            <span class="ai-step-num">01</span>
+                            <div>
+                                <h5>Discovery &amp; Requirements</h5>
+                                <p>Worked with school administrators and teachers to map exam workflows, subjects, class sizes and offline constraints.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="ai-step-num">02</span>
+                            <div>
+                                <h5>AI-Assisted Design</h5>
+                                <p>Used LLMs to draft data models, API contracts and UI flows, then refined them into a TypeScript-first architecture.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="ai-step-num">03</span>
+                            <div>
+                                <h5>React + TypeScript Frontend</h5>
+                                <p>Built the exam runner, timer, question navigator and admin dashboards with typed components and accessible UI.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="ai-step-num">04</span>
+                            <div>
+                                <h5>Node.js Backend &amp; Superbase</h5>
+                                <p>Implemented auth, question bank, attempt storage, auto-marking and audit logging with Express and Superbase.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="ai-step-num">05</span>
+                            <div>
+                                <h5>AI Integration</h5>
+                                <p>Connected LLM APIs for question drafting, difficulty suggestions, grading support and class-level analytics summaries.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="ai-step-num">06</span>
+                            <div>
+                                <h5>Testing, Offline Mode &amp; Deployment</h5>
+                                <p>Automated tests, offline sync, pilot exams in Nigerian schools, feedback loops and iterative improvements.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="ai-case-actions">
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-diagram-project"></i> View Related Projects</a>
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-envelope"></i> Discuss an AI Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-slider">
+                <div class="slider-container">
+                    <div class="slider-track">
+                        <div class="slide">
+                            <div class="project-card">
+                                <div class="project-image">
+                                    <img src="assets/images/projects/analyser.png" alt="Staff Performance Tracker" class="project-img">
+                                </div>
+                                <div class="project-content">
+                                    <h3>Staff Performance Tracker</h3>
+                                    <p>A smart Excel-based tool for tracking and analysing employee performance. It automates scoring, generates reports, and helps managers make data-driven decisions easily.</p>
+                                    <div class="project-tags">
+                                        <span class="tag">Microsoft Excel</span>
+                                        <span class="tag">VBA</span>
+                                        <span class="tag">Google Sheet</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="project-card">
+                                <div class="project-image">
+                                    <img src="assets/images/projects/dashboard1.png" alt="Road Accident Dashboard" class="project-img">
+                                </div>
+                                <div class="project-content">
+                                    <h3>Road Accident Dashboard</h3>
+                                    <p>An interactive tool for recording, tracking, and analysing road accident data. It helps users identify accident trends, causes, and high-risk locations through smart charts and reports.</p>
+                                    <div class="project-tags">
+                                        <span class="tag">Microsoft Excel</span>
+                                        <span class="tag">MySQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="project-card">
+                                <div class="project-image">
+                                    <img src="assets/images/projects/dashboard2.png" alt="Students' Performance Tracker" class="project-img">
+                                </div>
+                                <div class="project-content">
+                                    <h3>Students' Performance Tracker</h3>
+                                    <p>A simple and powerful tool for recording and analysing students' academic results. It helps teachers monitor progress, calculate averages, and identify areas needing improvement.</p>
+                                    <div class="project-tags">
+                                        <span class="tag">Microsoft Excel</span>
+                                        <span class="tag">VBA</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates">
+        <div class="container">
+            <h2 class="section-title">My Certificates</h2>
+            <div class="certificates-slider">
+                <div class="certificates-container">
+                    <div class="certificates-track">
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c1.jpg" alt="Project Management Foundations" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Project Management Foundations</h3>
+                                    <p>Learnt The Foundations of Project Management</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Project Management</span>
+                                        <span class="tag">Requirement Management</span>
+                                        <span class="tag">Project Management Institute</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c2.jpg" alt="Project Management Foundations" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Project Management Foundations: Requirements</h3>
+                                    <p>Expertise in creating compelling visual designs using Canva and Adobe Express</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">LinkedIn</span>
+                                        <span class="tag">Project Management</span>
+                                        <span class="tag">Requirement Management</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c3.jpg" alt="Managing Data With Microsoft 365" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Managing Data With Microsoft 365</h3>
+                                    <p>Advanced skills in data management</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Data Management</span>
+                                        <span class="tag">Microsoft 365</span>
+                                        <span class="tag">Automation</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c4.jpg" alt="Introduction to artificial intelligence" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Introduction to Artificial Intelligence</h3>
+                                    <p>User-centered design approach for creating intuitive digital experiences with Artificial Intelligence</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Artificial Intelligence for Business</span>
+                                        <span class="tag">Artificial Intelligence (AI)</span>
+                                        <span class="tag">User Research</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c5.jpg" alt="Business Analyst and Project Management Collaboration" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Business Analyst and Project Management Collaboration</h3>
+                                    <p>Comprehensive understanding of business analysis</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Business Analysis</span>
+                                        <span class="tag">Cross-Functional Collaboration</span>
+                                        <span class="tag">Project Management</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c6.jpg" alt="Generative AI Skills for Creative Content: Opportunities, Issues, and Ethics" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Generative AI Skills for Creative Content: Opportunities, Issues, and Ethics</h3>
+                                    <p>Expertise in generating creative content with Artificial Intelligence tools</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Artificial Intelligence for Design</span>
+                                        <span class="tag">Generative AI tools</span>
+                                        <span class="tag">Media Ethics</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c7.jpg" alt="English for IT 1" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>English for IT 1</h3>
+                                    <p>Excellent in the use of English for communication</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">CISCO Networking Academy</span>
+                                        <span class="tag">OPENEDG</span>
+                                        <span class="tag">English Language</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c8.jpg" alt="English for IT 2" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>English for IT 2</h3>
+                                    <p>Excellent in the use of English for communication</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">CISCO Networking Academy</span>
+                                        <span class="tag">OPENEDG</span>
+                                        <span class="tag">English Language</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c9.jpg" alt="Data Science Foundation" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Data Science Foundation</h3>
+                                    <p>Helping organisations to derive insight from their data</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Data Analysis</span>
+                                        <span class="tag">Data Science</span>
+                                        <span class="tag">Microsoft Excel</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c10.jpg" alt="Introduction to Data Analysis" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Introduction to Data Analysis</h3>
+                                    <p>Using data analysis tools to derive insight from data</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Data Analysis</span>
+                                        <span class="tag">Microsoft Excel</span>
+                                        <span class="tag">Artificial Intelligence</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c11.jpg" alt="Foundations of Cybersecurity" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Foundations of Cybersecurity</h3>
+                                    <p>Understanding of security principles and best practices</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Cybersecurity</span>
+                                        <span class="tag">Cyberspace</span>
+                                        <span class="tag">Security</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c12.jpg" alt="Professional Soft Skills Learning Pathway" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Professional Soft Skills Learning Pathway</h3>
+                                    <p>Understanding Professional Soft Skills</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Soft Skills</span>
+                                        <span class="tag">Learning Pathway</span>
+                                        <span class="tag">LinkedIn</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c13.jpg" alt="Introduction to Career Skills in Data Analytics" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Introduction to Career Skills in Data Analytics</h3>
+                                    <p>Understanding of data analytics principles and best practices</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Data Analytics</span>
+                                        <span class="tag">Tech Career Skills</span>
+                                        <span class="tag">Artificial Intelligence</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c14.jpg" alt="Career Essentials in Generative AI by Microsoft & LinkedIn" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Career Essentials in Generative AI by Microsoft & LinkedIn</h3>
+                                    <p>Career Essentials in Generative AI</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Artificial Intelligence</span>
+                                        <span class="tag">Computer Ethics</span>
+                                        <span class="tag">Generative AI</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c15.jpg" alt="Career Essentials in Data Analysis by Microsoft & LinkedIn" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Data Analysis</h3>
+                                    <p>Career Essentials in Data Analysis</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Data Analysis</span>
+                                        <span class="tag">Data Visualization</span>
+                                        <span class="tag">Data Analytics</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Additional 5 Certificates -->
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c16.jpg" alt="Advanced Excel for Data Analysis" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Career Essentials in Business Analysis</h3>
+                                    <p>Mastering advanced Excel functions for comprehensive business analysis and visualization</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Microsoft Excel</span>
+                                        <span class="tag">Data Analysis</span>
+                                        <span class="tag">Advanced Functions</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c17.jpg" alt="UI/UX Design Fundamentals" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Business Analyst and Project Management Collaboration</h3>
+                                    <p>Comprehensive understanding of business analysis and collaboration among team members</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Business Analysis</span>
+                                        <span class="tag">Project Management</span>
+                                        <span class="tag">Team Collaboration</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c18.jpg" alt="Business Analysis Foundations" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Business Analysis Foundations</h3>
+                                    <p>Foundations of Business Analysis</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Business Analysis</span>
+                                        <span class="tag">Microsoft</span>
+                                        <span class="tag">LinkedIn</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c19.jpg" alt="Cloud Computing Essentials" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>Generative AI Productivity Skills</h3>
+                                    <p>Generating professional content with AI </p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Artificial Intelligence</span>
+                                        <span class="tag">Content Creation</span>
+                                        <span class="tag">Generative AI</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="certificate-slide">
+                            <div class="certificate-card">
+                                <div class="certificate-image">
+                                    <img src="assets/images/certificates/c20.jpg" alt="Bachelor's Degree" class="certificate-img">
+                                </div>
+                                <div class="certificate-content">
+                                    <h3>B.Sc in Computer Science</h3>
+                                    <p>A sound ICT Instructor and Enthusiast</p>
+                                    <div class="certificate-tags">
+                                        <span class="tag">Computer Programmer</span>
+                                        <span class="tag">Computer Instructor</span>
+                                        <span class="tag">Second Class Honours (B.Sc)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="certificate-btn prev-certificate"><i class="fas fa-chevron-left"></i></button>
+                <button class="certificate-btn next-certificate"><i class="fas fa-chevron-right"></i></button>
+                <div class="certificate-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="testimonials-background">
+            <div class="testimonial-shapes">
+                <div class="t-shape t-shape-1"></div>
+                <div class="t-shape t-shape-2"></div>
+                <div class="t-shape t-shape-3"></div>
+                <div class="t-shape t-shape-4"></div>
+            </div>
+            <div class="floating-testimonials">
+                <div class="floating-testimonial">★</div>
+                <div class="floating-testimonial">★</div>
+                <div class="floating-testimonial">★</div>
+                <div class="floating-testimonial">★</div>
+                <div class="floating-testimonial">★</div>
+            </div>
+        </div>
+        <div class="container">
+            <h2 class="section-title">What Clients Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonials-track">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">Imaoruen delivered an exceptional file management platform that exceeded our expectations. His attention to detail and technical expertise are remarkable.</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="assets/images/testimonials/sarah.jpg" alt="Ann Johnson" class="author-img">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Ann Johnson</h4>
+                                    <p>ICT Instructor</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">The graphic design work Imaoruen created for our rebranding campaign was outstanding. He perfectly captured our vision and transformed it into stunning visuals.</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="assets/images/testimonials/john.jpg" alt="James Osundu" class="author-img">
+                                </div>
+                                <div class="author-info">
+                                    <h4>James Osundu</h4>
+                                    <p>Physicist</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">Imaoruen's spreadsheet automation solution saved our company hundreds of hours in manual work. His VBA expertise is truly impressive.</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="assets/images/testimonials/peter.jpg" alt="Andrew Davis" class="author-img">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Andrew Davis</h4>
+                                    <p>Finance Manager</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">Working with Imaoruen was a fantastic experience. His React components are clean, efficient, and well-documented. Highly recommended!</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="assets/images/testimonials/paul.jpg" alt="Sam Adiele" class="author-img">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Sam Adiele</h4>
+                                    <p>Software Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">The Canva templates Imaoruen designed for our social media campaigns have significantly improved our engagement rates. His design sense is exceptional.</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="assets/images/testimonials/beauty.jpg" alt="Wilson Favour" class="author-img">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Wilson Favour</h4>
+                                    <p>Social Media Manager</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="quote-icon">
+                                    <i class="fas fa-quote-left"></i>
+                                </div>
+                                <p class="testimonial-text">Imaoruen's Automated Computer Based Test software helped our school greatly. What used to take days now takes minutes. Incredible work!</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="assets/images/testimonials/ojo.jpg" alt="Ojo Felix" class="author-img">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Ojo Felix</h4>
+                                    <p>School Principal</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-dots"></div>
+                <button class="testimonial-btn prev-testimonial"><i class="fas fa-chevron-left"></i></button>
+                <button class="testimonial-btn next-testimonial"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - UPDATED FOR FORMSPREE -->
+    <section id="contact" class="contact">
+        <div class="contact-background">
+            <div class="ocean">
+                <div class="wave"></div>
+                <div class="wave"></div>
+                <div class="wave"></div>
+            </div>
+        </div>
+        <div class="container">
+            <h2 class="section-title contact-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>brightertechhub@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Nigeria</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- UPDATED FORM WITH FORMSPREE -->
+                <form class="contact-form" id="contact-form" action="https://formspree.io/f/mjgkdelj" method="POST">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" required>
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <!-- Formspree hidden fields -->
+                    <input type="hidden" name="_subject" value="New Message from Portfolio Website">
+                    <input type="text" name="_gotcha" style="display:none">
+                    <input type="hidden" name="_format" value="plain">
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-text">Send Message</span>
+                        <div class="btn-loading">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </div>
+                    </button>
+                    <p class="form-status" id="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Imaoruen Ikata</h3>
+                    <p>Software Developer | Graphic Designer | Spreadsheet Automation Expert</p>
+                </div>
+                <div class="footer-social">
+                    
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    
+                    
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Imaoruen Saviour Portfoluio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Gallery Content (Hidden in HTML) -->
+    <div id="gallery-content" style="display: none;">
+        <!-- Software Development Gallery -->
+        <div data-category="software">
+            <div class="gallery-item">
+                <img src="assets/images/gallery/software/websitepic1.png" alt="Professional Portfolio Website">
+                <div class="gallery-info">
+                    <h3>Portfolio Website</h3>
+                    <p>Responsive portfolio website built with HTML, CSS, and JavaScript featuring modern design and smooth animations.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/software/css.png" alt="Task Management App">
+                <div class="gallery-info">
+                    <h3>CSS Section</h3>
+                    <p>Designing Websites with CSS to add styling and layout.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/software/javascript.png" alt="E-Commerce Platform">
+                <div class="gallery-info">
+                    <h3>JavaScript Section</h3>
+                    <p>Designing Websites With JavaScript For Good User Interface And Excellent User Experience</p>
+                </div>
+            </div>
+           
+            <div class="gallery-item">
+                <img src="assets/images/gallery/software/html.png" alt="School Management System">
+                <div class="gallery-info">
+                    <h3>HTML Section</h3>
+                    <p>Building Websites With HTML For Good User Interface & User Experience</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Graphic Design Gallery -->
+        <div data-category="design">
+            
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/18.png" alt="Spring Valley School Flyers">
+                <div class="gallery-info">
+                    <h3>Crossover Night Design</h3>
+                    <p>Designed for Redeemed Christian Church of God</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/3.png" alt="Non-Profit Organization Materials">
+                <div class="gallery-info">
+                    <h3>Intensive External Exam Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/4.jpg" alt="Website Redesign">
+                <div class="gallery-info">
+                    <h3>Beauty Pageant Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/6.png" alt="Event Flyers">
+                <div class="gallery-info">
+                    <h3>Grandparents' Day Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/8.png" alt="Mobile App UI">
+                <div class="gallery-info">
+                    <h3>School Magazine Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/9.png" alt="Email Newsletter">
+                <div class="gallery-info">
+                    <h3>Book Cover Designed</h3>
+                    <p>Designed for a Client</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/10.png" alt="Presentation Deck">
+                <div class="gallery-info">
+                    <h3>TAAF Design</h3>
+                    <p>Designed for TAAF</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/11.png" alt="Book Cover">
+                <div class="gallery-info">
+                    <h3>Grandparents' Day Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/13.png" alt="Merchandise Design">
+                <div class="gallery-info">
+                    <h3>Book Cover Design</h3>
+                    <p>Designed for a Client</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/14.png" alt="Digital Ads">
+                <div class="gallery-info">
+                    <h3>Welcome Back to School Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/15.png" alt="Brochure Design">
+                <div class="gallery-info">
+                    <h3>Welcome Back to School Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/16.png" alt="Icon Set">
+                <div class="gallery-info">
+                    <h3>Youtube Thumbnail Design</h3>
+                    <p>Designed youtube thumbnail for youtube video</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/17.png" alt="Menu Design">
+                <div class="gallery-info">
+                    <h3>Super Heroes/Character Day Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="assets/images/gallery/design/20.png" alt="Billboard Design">
+                <div class="gallery-info">
+                    <h3>Fathers' Day Design</h3>
+                    <p>Designed for Spring Valley School</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Spreadsheet Automation Gallery -->
+        <div data-category="spreadsheet">
+            <div class="gallery-item">
+                <img src="assets/images/gallery/spreadsheet/Automated Result  Template.png" alt="Financial Dashboard">
+                <div class="gallery-info">
+                    <h3>Excel Automation with VBA Macros</h3>
+                    <p>Automating Tasks With Excel VBA</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/spreadsheet/cbt.png" alt="Computer Based Test Software">
+                <div class="gallery-info">
+                    <h3>Computer Based Test Software</h3>
+                    <p>Automated examination system built with Excel VBA featuring automatic questions upload and instant grading.</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/spreadsheet/Road Accident Dashboard with Excel.png" alt="Sales Analysis Tool">
+                <div class="gallery-info">
+                    <h3>Road Accident Dashboard with Excel</h3>
+                    <p>Building interactive Excel dashboards with real-time data</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/spreadsheet/Staff Performance Analyzer.png" alt="Budget Planner">
+                <div class="gallery-info">
+                    <h3>Automated Result Software with Excel VBA</h3>
+                    <p>Building Automated Result Software With Excel VBA</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/images/gallery/spreadsheet/Students' Performance Analyzer.png" alt="Staff Performance Tracker">
+                <div class="gallery-info">
+                    <h3>Staff Performance Tracker</h3>
+                    <p>Automated employee performance monitoring with KPI scoring, trend analysis, and reporting features.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Content (Hidden in HTML) -->
+    <div id="video-content" style="display: none;">
+        <!-- Software Development Videos -->
+        <div data-category="software">
+            <div class="video-item" data-youtube-id="J2MeJB1KcZs">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/J2MeJB1KcZs/hqdefault.jpg" alt="Attendance Tracking Software" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Attendance Tracking Application | Smart Employee & School Attendance Management System</h3>
+                    <p>In this video, i showcase a powerful attendance management system that i designed for schools, offices, and organizations. This application helps you track attendance automatically, reduce manual errors, and generate accurate reports with ease.</p>
+                </div>
+            </div>
+            <div class="video-item" data-youtube-id="ntA4TYXG6KA">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/ntA4TYXG6KA/hqdefault.jpg" alt="React Components Tutorial" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>How Responsive Is This Attendance Tracking Software? Full Device Demo</h3>
+                    <p>This video demonstrates the responsive design and performance of the Attendance Tracking Software that i designed across multiple devices, including mobile phones, tablets, laptops, and desktop computers.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Graphic Design Videos -->
+        <div data-category="design">
+            <div class="video-item" data-youtube-id="-ClFWrjQtaM">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/-ClFWrjQtaM/hqdefault.jpg" alt="From Data Science to Software Development" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>From Data Science to Software Development <i>(animation)</i></h3>
+                    <p>Watch this inspiring video that i designed with capcut</p>
+                </div>
+            </div>
+            <div class="video-item" data-youtube-id="pC6uh5i7uOQ">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/pC6uh5i7uOQ/hqdefault.jpg" alt="10 Duties of a Software Developer" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>10 Duties of a Software Developer</h3>
+                    <p>Watch this very inspiring video that i designed with capcut</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Spreadsheet Automation Videos -->
+        <div data-category="spreadsheet">
+            <div class="video-item" data-youtube-id="TMnRvj0sMFo">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/TMnRvj0sMFo/hqdefault.jpg" alt="Excel Automation with VBA" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Road Accident Dashboard with Excel</h3>
+                    <p>I developed a Road Accident Analysis Dashboard in Excel to visualize accident data such as locations, causes, vehicles involved, and casualty statistics. 
+                        The dashboard presents information through charts, summaries, and interactive filters to support better understanding of road safety issues. It can help authorities and organizations identify high-risk areas, evaluate safety measures, 
+                        and plan effective interventions. This project showcases my data analysis and visualization skills applied to real-life problems.</p>
+                </div>
+            </div>
+            <div class="video-item" data-youtube-id="-ql2d2vA2V0">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/-ql2d2vA2V0/hqdefault.jpg" alt="Computer Based Test Software Demo" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Automated Results Software with Excel VBA</h3>
+                    <p>I built an Automated Results Processing system with Excel VBA to simplify the computation of students' scores and grades. The software calculates totals, averages, grades, 
+                        and positions automatically and generates professional result sheets and report cards. It eliminates calculation errors, speeds up result preparation, and improves record keeping. 
+                        This project highlights my passion for using technology to solve real educational challenges.</p>
+                </div>
+            </div>
+            <div class="video-item" data-youtube-id="zKb9Ku6cBXE">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/zKb9Ku6cBXE/hqdefault.jpg" alt="Interactive Dashboard Creation" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Interactive Dashboard Creation</h3>
+                    <p>I create interactive dashboards that transform raw data into meaningful visual insights. Using tools like Excel and Power BI, 
+                        I design charts, tables, and dynamic filters that allow users to explore data easily and interact with reports in real time. My dashboards help businesses track performance, identify trends, 
+                        compare indicators, and make informed decisions quickly and confidently.</p>
+                </div>
+            </div>
+            <div class="video-item" data-youtube-id="CPYyOX6YuYQ">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/CPYyOX6YuYQ/hqdefault.jpg" alt="Advanced Data Analysis in Excel" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Staff Performance Tracker with Excel VBA</h3>
+                    <p>I designed a Staff Performance Tracker using Excel VBA to help organizations monitor employee productivity and appraisal records. 
+                        The system automates attendance tracking, task evaluation, and report generation, reducing manual workload and errors. 
+                        It provides management with clear performance insights and structured records for decision making. The project reflects my strength in using automation to transform everyday administrative processes into smart digital systems.</p>
+                </div>
+            </div>
+            <div class="video-item" data-youtube-id="pEzjbC3Qiag">
+                <div class="youtube-thumb">
+                    <img src="https://img.youtube.com/vi/pEzjbC3Qiag/hqdefault.jpg" alt="Staff Performance Tracker Tutorial" class="youtube-thumbnail">
+                    <div class="play-button">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Offline Computer Based Test Software</h3>
+                    <p>I developed an Offline Computer Based Test (CBT) software to enable schools and organizations conduct examinations without internet access. The system supports examination delivery, automatic marking, and instant result generation on a local computer. 
+                        The software is designed to be simple, reliable, and easy to deploy in environments with limited connectivity. This project demonstrates my ability to build practical educational solutions that improve efficiency, 
+                        reduce manual workload, and strengthen examination integrity.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Detail Content (Hidden in HTML) -->
+    <div id="detail-content" style="display: none;">
+        <!-- Software Development Details -->
+        <div data-category="software">
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>Professional Portfolio Website</h3>
+                    <p>A fully responsive portfolio website showcasing my skills and projects, built with modern web technologies.</p>
+                    <p><strong>Technologies:</strong> HTML5, CSS3, JavaScript, Responsive Design</p>
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>Responsive layout</li>
+                        <li>Smooth animations</li>
+                        <li>Interactive elements</li>
+                        <li>Contact form</li>
+                        <li>Project showcase</li>
+                    </ul>
+                    <h4>Challenges:</h4>
+                    <p>Creating a visually appealing design that works seamlessly across all devices and screen sizes.</p>
+                    <h4>Solution:</h4>
+                    <p>Implemented a mobile-first design approach with CSS Grid and Flexbox for layout, and added JavaScript for interactive elements and smooth scrolling.</p>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>School Management System</h3>
+                    <p>A comprehensive web-based school management platform designed to streamline administrative tasks, student management, and academic operations for educational institutions.</p>
+                    <p><strong>Technologies:</strong> React, Node.js, PostgreSQL, Express.js, JWT Authentication</p>
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>Student registration and profile management</li>
+                        <li>Automated grade calculation and report generation</li>
+                        <li>Attendance tracking with real-time notifications</li>
+                        <li>Teacher assignment and scheduling system</li>
+                        <li>Parent portal with progress monitoring</li>
+                        <li>Financial management and fee tracking</li>
+                    </ul>
+                    <h4>Technical Implementation:</h4>
+                    <p>Built with modern React hooks for state management, implemented secure JWT authentication, used PostgreSQL for flexible data storage, and created RESTful APIs with Express.js. The system features real-time updates using WebSocket connections and includes comprehensive admin dashboards with data visualization.</p>
+                    <h4>Outcome:</h4>
+                    <p>Reduced administrative workload by 60%, improved data accuracy, and provided real-time access to academic information for students, parents, and staff.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Graphic Design Details -->
+        <div data-category="design">
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>Educational Materials Design</h3>
+                    <p>Comprehensive design work for educational institutions including Spring Valley School and non-profit organizations.</p>
+                    <p><strong>Tools:</strong> Canva, Adobe Express</p>
+                    <p><strong>Deliverables:</strong> School event flyers, Educational posters, Non-profit marketing materials, Social media graphics, Presentation slides</p>
+                    <h4>Process:</h4>
+                    <p>Collaborated with school administrators and non-profit organizers to understand their needs, created design concepts, incorporated feedback, and delivered print-ready and digital materials.</p>
+                    <h4>Outcome:</h4>
+                    <p>The designs helped increase event attendance by 40% and improved engagement with the organizations' target audiences.</p>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>Flyer and Poster Design with Canva & LLM Integration</h3>
+                    <p>Revolutionary approach to graphic design combining Canva's design capabilities with Large Language Model (LLM) integration for enhanced creativity and efficiency.</p>
+                    <p><strong>Tools:</strong> Canva Pro, AI Language Models, Adobe Express</p>
+                    <p><strong>Innovative Features:</strong></p>
+                    <ul>
+                        <li>AI-powered content generation for compelling copy</li>
+                        <li>Automated design suggestions based on target audience</li>
+                        <li>Smart colour palette recommendations</li>
+                        <li>Layout optimization using Artificial Intelligence</li>
+                        <li>Multi-language support for global campaigns</li>
+                    </ul>
+                    <h4>Process:</h4>
+                    <p>Integrated LLM APIs with Canva to generate persuasive marketing copy, create engaging headlines, and suggest design improvements. Used AI to analyze audience demographics and tailor designs accordingly.</p>
+                    <h4>Projects Completed:</h4>
+                    <ul>
+                        <li>25+ event flyers for corporate clients</li>
+                        <li>15+ educational posters for schools</li>
+                        <li>12+ non-profit campaign materials</li>
+                        <li>4+ product launch promotional materials</li>
+                    </ul>
+                    <h4>Results:</h4>
+                    <p>Reduced design time by 50% while improving engagement metrics by 35%. Clients reported higher conversion rates and better audience response to AI-enhanced designs.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Spreadsheet Automation Details -->
+        <div data-category="spreadsheet">
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>Computer Based Test Software</h3>
+                    <p>An automated examination system built with Microsoft Excel VBA that streamlines test administration and grading.</p>
+                    <p><strong>Tools:</strong> Microsoft Excel, VBA</p>
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>Automated test generation</li>
+                        <li>Randomized question selection</li>
+                        <li>Auto-grading system</li>
+                        <li>Result analysis</li>
+                        <li>Student performance tracking</li>
+                    </ul>
+                    <h4>Process:</h4>
+                    <p>Analyzed traditional paper-based testing challenges, designed an intuitive user interface, implemented VBA automation for test generation and grading, and created comprehensive reporting features.</p>
+                    <h4>Outcome:</h4>
+                    <p>Reduced test administration time by 80% and eliminated manual grading errors, providing instant results to students and detailed analytics to educators.</p>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>Staff Performance Tracker with Excel VBA</h3>
+                    <p>Comprehensive employee performance monitoring system that automates KPI tracking, performance reviews, and career development planning.</p>
+                    <p><strong>Tools:</strong> Microsoft Excel, VBA, Power Query</p>
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>Automated KPI calculation and scoring</li>
+                        <li>Performance trend analysis with visual dashboards</li>
+                        <li>Automated report generation for management reviews</li>
+                        <li>Employee self-assessment integration</li>
+                        <li>Career progression tracking and recommendations</li>
+                    </ul>
+                    <h4>Technical Implementation:</h4>
+                    <p>Developed complex VBA algorithms for weighted scoring systems, created interactive dashboards with dynamic charts, implemented data validation for accuracy, and built automated email reporting system.</p>
+                    <h4>Benefits:</h4>
+                    <p>Reduced HR administrative time by 70%, improved performance review accuracy, and provided data-driven insights for talent management decisions.</p>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>Automated Result Manager with Excel VBA</h3>
+                    <p>Advanced academic result processing system that automates grade calculation, transcript generation, and academic reporting for educational institutions.</p>
+                    <p><strong>Tools:</strong> Microsoft Excel, VBA, Advanced Formulas</p>
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>Automated grade calculation with customizable grading systems</li>
+                        <li>Transcript generation with institutional branding</li>
+                        <li>Class and subject ranking automation</li>
+                        <li>Progress tracking across academic terms</li>
+                        <li>Parent report generation in multiple formats</li>
+                    </ul>
+                    <h4>Technical Implementation:</h4>
+                    <p>Built complex VBA modules for different grading systems (percentage, GPA, letter grades), created template-based report generation, implemented data validation for academic integrity, and developed bulk processing capabilities.</p>
+                    <h4>Impact:</h4>
+                    <p>Reduced result processing time from days to minutes, eliminated calculation errors, and provided comprehensive academic analytics for institutional improvement.</p>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>Road Accident Dashboard with Excel</h3>
+                    <p>Interactive data visualization tool for analyzing road accident patterns, identifying high-risk areas, and supporting traffic safety initiatives.</p>
+                    <p><strong>Tools:</strong> Microsoft Excel, Power Pivot, Data Visualization</p>
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>Interactive maps showing accident hotspots</li>
+                        <li>Time-based analysis of accident trends</li>
+                        <li>Vehicle type and weather condition correlations</li>
+                        <li>Casualty analysis and severity tracking</li>
+                        <li>Automated reporting for traffic authorities</li>
+                    </ul>
+                    <h4>Data Integration:</h4>
+                    <p>Integrated multiple data sources including police reports, weather data, and traffic volume statistics. Used Power Pivot for data modeling and created dynamic dashboards with slicers and timelines for interactive analysis.</p>
+                    <h4>Applications:</h4>
+                    <p>Used by traffic police for resource allocation, by urban planners for road safety improvements, and by insurance companies for risk assessment.</p>
+                </div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-info">
+                    <h3>Students' Performance Dashboard with Excel VBA</h3>
+                    <p>Comprehensive academic monitoring system that provides real-time insights into student performance across multiple subjects and assessment types.</p>
+                    <p><strong>Tools:</strong> Microsoft Excel, VBA, Advanced Charts</p>
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>Real-time performance tracking across subjects</li>
+                        <li>Comparative analysis with class averages</li>
+                        <li>Attendance and participation correlation</li>
+                        <li>Early warning system for at-risk students</li>
+                        <li>Parent-teacher conference preparation reports</li>
+                    </ul>
+                    <h4>Technical Implementation:</h4>
+                    <p>Developed VBA-powered data processing engine, created interactive dashboards with drill-down capabilities, implemented conditional formatting for quick insights, and built automated alert systems for performance thresholds.</p>
+                    <h4>Educational Impact:</h4>
+                    <p>Enabled proactive intervention for struggling students, improved parent-teacher communication, and provided data-driven insights for curriculum improvement.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="gallery-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">Project Gallery</h2>
+            <div class="gallery-container">
+                <!-- Gallery content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <div id="video-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">Project Videos</h2>
+            <div class="video-container">
+                <!-- Video content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <div id="detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">Project Details</h2>
+            <div class="detail-container">
+                <!-- Detail content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <!-- YouTube Video Player Modal -->
+    <div id="youtube-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="youtube-title">YouTube Video</h2>
+            <div id="youtube-player"></div>
+            <p id="youtube-description"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
